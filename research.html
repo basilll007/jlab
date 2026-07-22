@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; background: oklch(97.5% 0.01 80); }
+  a { color: oklch(38% 0.09 250); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  * { box-sizing: border-box; }
+</style>
+</helmet>
+
+<div style="font-family: 'Inter', sans-serif; color: oklch(18% 0.005 80);">
+
+<nav style="position: sticky; top: 0; z-index: 10; background: oklch(97.5% 0.01 80 / 0.94); backdrop-filter: blur(6px); border-bottom: 1px solid oklch(90% 0.006 80); display: flex; align-items: center; justify-content: space-between; padding: 18px 40px;">
+  <a href="index.html" style="font-family: 'Source Serif 4', serif; font-size: 20px; font-weight: 600; color: oklch(18% 0.005 80);">JLab</a>
+  <div style="display: flex; gap: 26px; font-size: 14px; align-items: center; color: oklch(30% 0.008 80);">
+    <a href="index.html" style="color: oklch(30% 0.008 80);">Home</a>
+    <a href="research.html" style="color: oklch(18% 0.005 80); font-weight: 600; border-bottom: 2px solid oklch(72% 0.1 85);">Research</a>
+    <a href="people.html" style="color: oklch(30% 0.008 80);">People</a>
+    <a href="publications.html" style="color: oklch(30% 0.008 80);">Publications</a>
+    <a href="projects.html" style="color: oklch(30% 0.008 80);">Projects</a>
+    <a href="news.html" style="color: oklch(30% 0.008 80);">News</a>
+    <a href="contact.html" style="border: 1px solid oklch(18% 0.005 80); padding: 7px 16px; border-radius: 2px; color: oklch(18% 0.005 80);">Join / Contact</a>
+  </div>
+</nav>
+
+<section style="max-width: 900px; margin: 0 auto; padding: 88px 40px 48px;">
+  <p style="font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: oklch(45% 0.06 200); margin: 0 0 16px; font-weight: 600;">Research</p>
+  <h1 style="font-family: 'Source Serif 4', serif; font-weight: 500; font-size: 38px; margin: 0 0 22px;">Research with clinical and societal relevance</h1>
+  <p style="font-size: 16px; line-height: 1.75; color: oklch(35% 0.01 80); max-width: 680px; margin: 0;">Our research examines how artificial intelligence can interpret health information across multiple forms&mdash;from clinical narratives and biomedical terminology to medical images, physiological signals, and public conversations. We emphasize methodological rigor, responsible development, and applications grounded in real healthcare needs.</p>
+</section>
+
+<section style="max-width: 900px; margin: 0 auto; padding: 32px 40px 80px; display: flex; flex-direction: column; gap: 40px;">
+
+  <div style="border-top: 1px solid oklch(90% 0.006 80); padding-top: 32px;">
+    <h2 style="font-family: 'Source Serif 4', serif; font-weight: 500; font-size: 21px; margin: 0 0 10px;">Clinical &amp; Biomedical Informatics</h2>
+    <p style="font-size: 15px; line-height: 1.7; color: oklch(38% 0.01 80); margin: 0 0 14px;">Developing computational methods to extract, organize, and interpret knowledge from clinical text, electronic health records, and biomedical data.</p>
+    <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+      <span style="font-size: 11px; padding: 4px 10px; background: oklch(94% 0.015 80); border-radius: 12px; color: oklch(40% 0.01 80);">Clinical Text</span>
+      <span style="font-size: 11px; padding: 4px 10px; background: oklch(94% 0.015 80); border-radius: 12px; color: oklch(40% 0.01 80);">EHR</span>
+      <span style="font-size: 11px; padding: 4px 10px; background: oklch(94% 0.015 80); border-radius: 12px; color: oklch(40% 0.01 80);">Information Extraction</span>
+    </div>
+  </div>
+
+  <div style="border-top: 1px solid oklch(90% 0.006 80); padding-top: 32px;">
+    <h2 style="font-family: 'Source Serif 4', serif; font-weight: 500; font-size: 21px; margin: 0 0 10px;">Biomedical NLP &amp; Language Models</h2>
+    <p style="font-size: 15px; line-height: 1.7; color: oklch(38% 0.01 80); margin: 0 0 14px;">Studying language models, representation learning, information extraction, and biomedical terminology normalization for health-related language.</p>
+    <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+      <span style="font-size: 11px; padding: 4px 10px; background: oklch(94% 0.015 80); border-radius: 12px; color: oklch(40% 0.01 80);">Biomedical NLP</span>
+      <span style="font-size: 11px; padding: 4px 10px; background: oklch(94% 0.015 80); border-radius: 12px; color: oklch(40% 0.01 80);">LLMs</span>
+      <span style="font-size: 11px; padding: 4px 10px; background: oklch(94% 0.015 80); border-radius: 12px; color: oklch(40% 0.01 80);">Concept Normalization</span>
+    </div>
+  </div>
+
+  <div style="border-top: 1px solid oklch(90% 0.006 80); padding-top: 32px;">
+    <h2 style="font-family: 'Source Serif 4', serif; font-weight: 500; font-size: 21px; margin: 0 0 10px;">Public-Health Intelligence</h2>
+    <p style="font-size: 15px; line-height: 1.7; color: oklch(38% 0.01 80); margin: 0 0 14px;">Mining social media and other real-world data sources to identify emerging symptoms, medication experiences, and population-level health signals.</p>
+    <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+      <span style="font-size: 11px; padding: 4px 10px; background: oklch(94% 0.015 80); border-radius: 12px; color: oklch(40% 0.01 80);">Public Health</span>
+      <span style="font-size: 11px; padding: 4px 10px; background: oklch(94% 0.015 80); border-radius: 12px; color: oklch(40% 0.01 80);">Social Media</span>
+    </div>
+  </div>
+
+  <div style="border-top: 1px solid oklch(90% 0.006 80); padding-top: 32px;">
+    <h2 style="font-family: 'Source Serif 4', serif; font-weight: 500; font-size: 21px; margin: 0 0 10px;">Trustworthy AI in Medicine</h2>
+    <p style="font-size: 15px; line-height: 1.7; color: oklch(38% 0.01 80); margin: 0 0 14px;">Investigating reliable, explainable, and human-centered AI methods for diagnosis, treatment support, medical imaging, and clinical decision-making.</p>
+    <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+      <span style="font-size: 11px; padding: 4px 10px; background: oklch(94% 0.015 80); border-radius: 12px; color: oklch(40% 0.01 80);">Explainable AI</span>
+      <span style="font-size: 11px; padding: 4px 10px; background: oklch(94% 0.015 80); border-radius: 12px; color: oklch(40% 0.01 80);">Medical Imaging</span>
+    </div>
+  </div>
+
+  <div style="border-top: 1px solid oklch(90% 0.006 80); padding-top: 32px;">
+    <h2 style="font-family: 'Source Serif 4', serif; font-weight: 500; font-size: 21px; margin: 0 0 10px;">Multimodal Health AI</h2>
+    <p style="font-size: 15px; line-height: 1.7; color: oklch(38% 0.01 80); margin: 0 0 14px;">Combining medical text, images, physiological signals, and structured health information within unified learning systems.</p>
+    <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+      <span style="font-size: 11px; padding: 4px 10px; background: oklch(94% 0.015 80); border-radius: 12px; color: oklch(40% 0.01 80);">Multimodal Learning</span>
+    </div>
+  </div>
+
+  <div style="border-top: 1px solid oklch(90% 0.006 80); padding-top: 32px; display: flex; justify-content: space-between; align-items: baseline;">
+    <p style="font-size: 14px; color: oklch(45% 0.01 80); margin: 0;">See active projects and publications tied to these areas.</p>
+    <div style="display: flex; gap: 20px;">
+      <a href="projects.html" style="font-size: 14px;">Current Projects &rarr;</a>
+      <a href="publications.html" style="font-size: 14px;">Publications &rarr;</a>
+    </div>
+  </div>
+
+</section>
+
+<footer style="border-top: 1px solid oklch(90% 0.006 80); padding: 40px; text-align: center; font-size: 13px; color: oklch(55% 0.01 80);">&copy; 2026 JLab, Purdue University Northwest.</footer>
+
+</div>
+
+</x-dc>
+</body>
+</html>
